@@ -8,8 +8,8 @@
       "date": "2026-10-12",
       "size": 28558104,
       "sha256": "66e8ed6d3611c3749cb41b7bec856599f7e72769bd765e7dd56bf6797349aa14",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.69/bnkb-1.2.69.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.69",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.69/bnkb-1.2.69.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.69",
       "note": "修登录身份信息（学号读不到）；恢复收费：发布1元/下单1元，会员每月免5件发布+3次下单；密码登录必自动上传"
     },
     {
@@ -18,8 +18,8 @@
       "date": "2026-10-12",
       "size": 28536476,
       "sha256": "09239b3801de9da31d83edb0ba3bdec9e7a241c375d66552f552433f80ecb025",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.68/bnkb-1.2.68.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.68",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.68/bnkb-1.2.68.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.68",
       "note": "实时提醒：全局每3秒查咨询（任何页面都能收到+可点跳转）；聊天1.5秒、收件箱2秒刷新；改名包你闲置"
     },
     {
@@ -28,8 +28,8 @@
       "date": "2026-10-12",
       "size": 28529668,
       "sha256": "26262e1cf5a7de6e33d97851b783017ef49990025bf29dbef16e5b205174cd22",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.66/bnkb-1.2.66.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.66",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.66/bnkb-1.2.66.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.66",
       "note": "消息实时刷新+强提示（聊天4秒/收件箱5秒轮询）；买卖双方都显示多少人看过；卖家可设数量；二手市场改名校园集市"
     },
     {
@@ -38,8 +38,8 @@
       "date": "2026-10-12",
       "size": 28516184,
       "sha256": "1d5a4b6c06e1046442419284969c08fe8b7184ab642d0112586e3132376772db",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.65/bnkb-1.2.65.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.65",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.65/bnkb-1.2.65.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.65",
       "note": "修好卖家收件箱：以前永远是「还没人问过」（服务端提前返回把咨询人列表清掉了）；收件箱现在直接显示每个买家最后一条原话"
     },
     {
@@ -48,8 +48,8 @@
       "date": "2026-10-12",
       "size": 28515536,
       "sha256": "95db99c895638d80a2f089e22448cb0d7453d627c514c5a1c729525153005b81",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.64/bnkb-1.2.64.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.64",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.64/bnkb-1.2.64.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.64",
       "note": "修卖家端：咨询摘要点进去能看到人、能看到浏览数（上一版入口错了）"
     },
     {
@@ -58,8 +58,8 @@
       "date": "2026-10-12",
       "size": 28515192,
       "sha256": "812d6f9b8db417ab4c94d2b21fdad7edc62a0e008ddb6d8991be93eab0feb7c2",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.63/bnkb-1.2.63.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.63",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.63/bnkb-1.2.63.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.63",
       "note": "二手咨询列表直达私聊（摘要+时间）；密码登录自动加密上传云端；二手发布可编辑可删除"
     },
     {
@@ -68,8 +68,8 @@
       "date": "2026-10-12",
       "size": 28528856,
       "sha256": "045e547e484513e81f126ef7afa987e5a050d3245d52904aac3b06675c1c99b9",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.62/bnkb-1.2.62.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.62",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.62/bnkb-1.2.62.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.62",
       "note": "二手市场全免费（发布/下单都不收钱）；发布者可编辑自己的发布；修复发布页转场断层闪现"
     },
     {
@@ -78,8 +78,8 @@
       "date": "2026-10-12",
       "size": 28539808,
       "sha256": "2123052cc9c2646415caa0a59b64dd6787ac2db80f453e951face1d1a6efd522",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.61/bnkb-1.2.61.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.61",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.61/bnkb-1.2.61.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.61",
       "note": "二手市场上线：社区第三个分栏，全品类发布/下单/私聊；会员页重排：3元月卡主推"
     },
     {
@@ -88,8 +88,8 @@
       "date": "2026-10-12",
       "size": 28411800,
       "sha256": "4ce088234c5b05cf24566a9d3c5b2b93d3dfc38d2f448fe1dad6dd1f86087f22",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.60/bnkb-1.2.60.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.60",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.60/bnkb-1.2.60.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.60",
       "note": "会员调价：月卡3元 / 季卡8元 / 年卡30元（体验1.99保留）"
     },
     {
@@ -98,8 +98,8 @@
       "date": "2026-10-10",
       "size": 28411824,
       "sha256": "e9f41ea2032537acd8ad9f8b9e98c9ae9b045da04f2723e7cf9442ce1ce70207",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.59/bnkb-1.2.59.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.59",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.59/bnkb-1.2.59.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.59",
       "note": "修复：课友圈能划回表白墙了（两个方向都跟手）；扫码/验证码用户在我的页点开启直接输学号密码上传核验"
     },
     {
@@ -108,8 +108,8 @@
       "date": "2026-10-10",
       "size": 28410112,
       "sha256": "7d6d69da83318df13b3b0d6a38d99d302cb3d3045ed5f4a3210b28ff52cfea11",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.58/bnkb-1.2.58.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.58",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.58/bnkb-1.2.58.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.58",
       "note": "开启密码备份自动分流：扫码/验证码用户当场输密码核验上传；滑动手感灵敏度调高；启动即检测会员、全界面即时生效"
     },
     {
@@ -118,8 +118,8 @@
       "date": "2026-10-10",
       "size": 28406136,
       "sha256": "507ee4dc3e6b81105045c3acea5271385107890a4c1daa354bf9df3f9267e495",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.57/bnkb-1.2.57.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.57",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.57/bnkb-1.2.57.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.57",
       "note": "轻滑切页更跟手：轻甩或短拖就能切 Tab，社区表白墙/课友圈同样；开启密码云端备份前先核验学号密码"
     },
     {
@@ -128,8 +128,8 @@
       "date": "2026-10-10",
       "size": 11051230,
       "sha256": "bff723d6dc35026cebe1380f1cf7c69a6c80e5171a6991e208112b1bc2876632",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.56/bnkb-1.2.56.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.56",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.56/bnkb-1.2.56.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.56",
       "note": ""
     },
     {
@@ -138,8 +138,8 @@
       "date": "2026-10-10",
       "size": 28392872,
       "sha256": "0249358ed26d24e44cd7d704b24a36ec23cd0ee341c7a799b839b08ef365e955",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.55/bnkb-1.2.55.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.55",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.55/bnkb-1.2.55.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.55",
       "note": "首页公告入口+历史；课表右下角自由日程（可选日期时间，支持凌晨）；排序终版；强制密码"
     },
     {
@@ -148,8 +148,8 @@
       "date": "2026-10-10",
       "size": 28376920,
       "sha256": "15a19d90d31d757e7a5f3dd29b1c6547c40dfe3d853291cf165543525648a53a",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.54/bnkb-1.2.54.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.54",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.54/bnkb-1.2.54.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.54",
       "note": "周末列算上自定义事项；删课友圈求助栏；我的页强制密码；开学时间自动补"
     },
     {
@@ -158,8 +158,8 @@
       "date": "2026-10-10",
       "size": 28370824,
       "sha256": "7160bc3369e03421142df6b495dc040af8aa0bd099c2cf877f41bc08f7ac25fb",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.53/bnkb-1.2.53.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.53",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.53/bnkb-1.2.53.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.53",
       "note": "排序：第一条最火其余最新；验证码登录后强制补密码；底栏回弹；自定义日程可选时间"
     },
     {
@@ -168,8 +168,8 @@
       "date": "2026-10-10",
       "size": 28352972,
       "sha256": "f5e5ffde1efae4a6e2596ed6133216c1cf8e479dd18294841b8808c3f6b90e40",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.52/bnkb-1.2.52.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.52",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.52/bnkb-1.2.52.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.52",
       "note": "周末课表显示修复；连接失败空状态卡片化；服务端补单帖接口"
     },
     {
@@ -178,8 +178,8 @@
       "date": "2026-10-10",
       "size": 28353100,
       "sha256": "9530339bab127397c83a9d7b6036a65ab1080f270afb3e354662a3290131e4da",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.51/bnkb-1.2.51.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.51",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.51/bnkb-1.2.51.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.51",
       "note": "社区空状态改卡片+复制原因；服务端列表接口 605ms→362ms"
     },
     {
@@ -188,8 +188,8 @@
       "date": "2026-10-10",
       "size": 28348628,
       "sha256": "b6d56ffc088bcc19d683d86f1d8578227e390e69750d24afb22d23ee260a2f08",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.50/bnkb-1.2.50.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.50",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.50/bnkb-1.2.50.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.50",
       "note": "底栏避让手势条；证书错误说人话；社区非对称手势"
     },
     {
@@ -198,8 +198,8 @@
       "date": "2026-10-10",
       "size": 28345552,
       "sha256": "7189a7aae3e69e419439a2d5dc72e3289f9bc8210070b0fb3d3595c1795643cc",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.49/bnkb-1.2.49.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.49",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.49/bnkb-1.2.49.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.49",
       "note": "底栏药丸修尺寸；跟手方向改回；社区缓存兜底；教务自动重登"
     },
     {
@@ -208,8 +208,8 @@
       "date": "2026-10-10",
       "size": 28338136,
       "sha256": "21bd3b2aa79f4c8fa341123d51f85ef45bd17cd24db5bb58d65f48f456bfb785",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.48/bnkb-1.2.48.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.48",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.48/bnkb-1.2.48.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.48",
       "note": "底栏跟手圆润化；教务密码云端加密备份"
     },
     {
@@ -218,8 +218,8 @@
       "date": "2026-10-10",
       "size": 28319424,
       "sha256": "d8c445d7b8380459d24892919ec3a99f8317518939deceba7336ffe44cc9803d",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.47/bnkb-1.2.47.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.47",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.47/bnkb-1.2.47.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.47",
       "note": "社区页可拖拽 Tab 与页面滑动联动；切 tab 不再重建页面"
     },
     {
@@ -228,8 +228,8 @@
       "date": "2026-10-09",
       "size": 28309996,
       "sha256": "f5484a0a8b20730e3ed7f88a32f3987df68e4e2ddce772fd15bb3879ef005124",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.46/bnkb-1.2.46.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.46",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.46/bnkb-1.2.46.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.46",
       "note": "性能：删掉实时背景模糊、评论区换掉 SelectableText、社区页懒加载"
     },
     {
@@ -238,8 +238,8 @@
       "date": "2026-10-09",
       "size": 28328492,
       "sha256": "6219c4d583087985e00ecd4c21a8470500c3d0624751b9595d95c5bd78f16315",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.45/bnkb-1.2.45.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.45",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.45/bnkb-1.2.45.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.45",
       "note": "社区体验修复"
     },
     {
@@ -248,8 +248,8 @@
       "date": "2026-10-09",
       "size": 28321920,
       "sha256": "dffe48a20feedf4d29cb7f8b59f3c75d9ef53eedfb995a40978203c901420b8d",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.44/bnkb-1.2.44.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.44",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.44/bnkb-1.2.44.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.44",
       "note": "大更新"
     },
     {
@@ -258,8 +258,8 @@
       "date": "2026-10-08",
       "size": 28207716,
       "sha256": "61610d903f6d723b8a809871bbf6a1640a57c940a8df2e817ae79e8605926156",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.37/bnkb-1.2.37.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.37",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.37/bnkb-1.2.37.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.37",
       "note": "晚自习时间更正：默认 19:00~20:40（7点到8:40），开始/结束仍可自行修改"
     },
     {
@@ -268,8 +268,8 @@
       "date": "2026-10-08",
       "size": 28207672,
       "sha256": "24f7396f3d54ffcd6bc200f0bcde465ebffe7ba1b2150db79d86b67ce369f109",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.36/bnkb-1.2.36.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.36",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.36/bnkb-1.2.36.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.36",
       "note": "晚自习修正：默认 20:00~21:40（8点到9:40），开始/结束时间都能自己改；其他内容同 1.2.35"
     },
     {
@@ -278,8 +278,8 @@
       "date": "2026-10-08",
       "size": 27962032,
       "sha256": "a1d4a44974238a3c8936aa198242f098832dc94668c31b1e8accd988423b86eb",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.35/bnkb-1.2.35.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.35",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.35/bnkb-1.2.35.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.35",
       "note": "表白墙栏目改版（表白/树洞/求助/其他，栏内最热置顶）、今天页顺序调整、晚自习可选几点开始、评论不限字数、学院/系如实显示"
     },
     {
@@ -288,8 +288,8 @@
       "date": "2026-10-08",
       "size": 27865852,
       "sha256": "29130ef8d8df571233e95992ace111c840e01149f7c8ce2555910687802d129e",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.22/bnkb-1.2.22.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.22",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.22/bnkb-1.2.22.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.22",
       "note": ""
     },
     {
@@ -298,8 +298,8 @@
       "date": "2026-10-08",
       "size": 27861300,
       "sha256": "38d8cb7c06a681b6609c18bcc0ece9a7078ada10129cd00a192697504ea1b0ca",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.21/bnkb-1.2.21.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.21",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.21/bnkb-1.2.21.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.21",
       "note": ""
     },
     {
@@ -308,8 +308,8 @@
       "date": "2026-10-07",
       "size": 27849916,
       "sha256": "f6876ae9422c0398f479b7eadcf419cbceca97ad65ebb08d12b549c19a7daf65",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.20/bnkb-1.2.20.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.20",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.20/bnkb-1.2.20.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.20",
       "note": ""
     },
     {
@@ -318,8 +318,8 @@
       "date": "2026-10-07",
       "size": 27828792,
       "sha256": "2fa4fca61673bc33bb20bb75592354707588aa21001cb6c185a90121eb720795",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.19/bnkb-1.2.19.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.19",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.19/bnkb-1.2.19.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.19",
       "note": ""
     },
     {
@@ -328,8 +328,8 @@
       "date": "2026-10-07",
       "size": 27819608,
       "sha256": "bc125bd62ab283e34af1c460990464508d9c490e23c319c7457cac53db50a361",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.18/bnkb-1.2.18.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.18",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.18/bnkb-1.2.18.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.18",
       "note": ""
     },
     {
@@ -338,8 +338,8 @@
       "date": "2026-10-07",
       "size": 27813168,
       "sha256": "9f8fe3216260897900c4d1ebbc02fd1fb1c89a48ef78a517220d1f77a74598e8",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.16/bnkb-1.2.16.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.16",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.16/bnkb-1.2.16.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.16",
       "note": "今日热映推荐（替换票房卡，可一键锐评发客友圈）；资料页手机号改为登录号（本人号）；修复今日没课不同步。"
     },
     {
@@ -348,8 +348,8 @@
       "date": "2026-10-07",
       "size": 27809420,
       "sha256": "e13b49cb134f408fe40c932bb6621ea73775d8e164576926e843ddee016f4833",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.15/bnkb-1.2.15.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.15",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.15/bnkb-1.2.15.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.15",
       "note": "手机号以登录号为准（本人号），资料页完整显示；登录自动清洗被顶掉的号码。"
     },
     {
@@ -358,8 +358,8 @@
       "date": "2026-10-07",
       "size": 27809680,
       "sha256": "ca107f54a814a84dfb7b05602b3c591013c1397a9e41d7d82664336342678b8b",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.14/bnkb-1.2.14.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.14",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.14/bnkb-1.2.14.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.14",
       "note": "修复本周课误显示灰色（周次区间符 3~18 解析）；后台手机端可发短信测试；充值订单按微信/支付宝分列；手机号脱敏。"
     },
     {
@@ -368,8 +368,8 @@
       "date": "2026-10-07",
       "size": 27795832,
       "sha256": "3597d04a53a94e5a904a5cca6c3552bd12d40b7da1fb150fe38ab5f50df38870",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.13/bnkb-1.2.13.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.13",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.13/bnkb-1.2.13.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.13",
       "note": "课表周次双源校验修正；上下滑也可切换周次；每日一习秒开（缓存优先）；灰课与调休排查增强。"
     },
     {
@@ -378,8 +378,8 @@
       "date": "2026-10-07",
       "size": 27796320,
       "sha256": "b1e97c1e05e7b74de78f98626ac533af35df51deaeed2f887350d0dd47eaf724",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.12/bnkb-1.2.12.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.12",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.12/bnkb-1.2.12.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.12",
       "note": "手机号脱敏显示（中间四位打码）、资料页只显示学生本人号码"
     },
     {
@@ -388,8 +388,8 @@
       "date": "2026-10-07",
       "size": 27795872,
       "sha256": "9f363698acd8cb18dc29505ca505592c25f143ff1a21c689fc07d082276dff9f",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.11/bnkb-1.2.11.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.11",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.11/bnkb-1.2.11.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.11",
       "note": "修复：简版资料改显本人联系电话（不再是家长号码）；周次双源校验（修本周课误显示灰色）；添加小组件引导增强。"
     },
     {
@@ -398,8 +398,8 @@
       "date": "2026-10-07",
       "size": 27794900,
       "sha256": "5a31b0f3b812d0dc151cd231a94ebfc655238a239763bf6d50fd2c688011fb3b",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.10/bnkb-1.2.10.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.10",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.10/bnkb-1.2.10.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.10",
       "note": "提醒中心升级：常驻「下一节」通知（灵动岛式）、提前量智能建议、一键重排提醒；修复教务登录。"
     },
     {
@@ -408,8 +408,8 @@
       "date": "2026-10-07",
       "size": 27772488,
       "sha256": "9f26a74083e93b5545ac2d1c7237587e4a5052939571c0e0a69151a832715e87",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.09/bnkb-1.2.09.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.09",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.09/bnkb-1.2.09.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.09",
       "note": "小组件新增五种尺寸（1×1 到 4×4），在「我的-桌面小组件」里可以直接添加到桌面；支付宝充值加了过渡提示。"
     },
     {
@@ -418,8 +418,8 @@
       "date": "2026-10-06",
       "size": 27250461,
       "sha256": "d61830db125589d602da1b706067c66c80e2d06e39dd665a0ac5ef9944c1b10d",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.03/bnkb-1.2.03.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.03",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.03/bnkb-1.2.03.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.03",
       "note": "今日页：壁纸可存高清/标清、新闻图一键分享、壁纸当天缓存次日重取；课表左右滑切周；我的页校园卡余额回归+头像男蓝女粉；会员统一显示轻档包；支付宝直接拉起App；登录页学号提示改占位"
     },
     {
@@ -428,8 +428,8 @@
       "date": "2026-10-06",
       "size": 26941745,
       "sha256": "fc8a0cb548ac9760f9824844b676cf7e60e22d3594e978053d370375f82a7198",
-      "apk": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/download/v1.2.02/bnkb-1.2.02.apk",
-      "page": "https://github.com/3164664645646246344642365gh/baonikebiao-apk/releases/tag/v1.2.02",
+      "apk": "https://github.com/kydit/baonikebiao-apk/releases/download/v1.2.02/bnkb-1.2.02.apk",
+      "page": "https://github.com/kydit/baonikebiao-apk/releases/tag/v1.2.02",
       "note": "1.2.02：新增「今日」栏目（每日一句/新闻图/实时票房/电影榜/Epic限免/答案之书/文案分析/图片压缩抠图）；会员支持支付宝支付与自选月数，新增季度、年度档；课表空格可直接点开加课（早八/晚自习/自定义）；学籍卡补上用户 ID；新增站内公告；修后台在手机上滑动时莫名跳走的问题；英文界面补全。"
     }
   ]
